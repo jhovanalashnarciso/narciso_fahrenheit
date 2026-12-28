@@ -1,7 +1,4 @@
-# narciso_fahrenheit
-
 #include <stdio.h>
-
 int main() {
 
     //declare variables
